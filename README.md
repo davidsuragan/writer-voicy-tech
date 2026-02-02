@@ -30,6 +30,8 @@ pip install requests
 3. `session` мәнін көшіріп алып, `src/config.py` ішіндегі `SESSION_ID`-ге
    қойыңыз.
 
+![Session cookie screenshot](src/example.jpg)
+
 ### Іске қосу:
 
 1. Аудионы жүктеу:
